@@ -1,1 +1,1 @@
-![UI](images/image1.jpeg)
+![UI](https://raw.githubusercontent.com/jesse-bennett/Budget-App/master/images/image1.jpg)
