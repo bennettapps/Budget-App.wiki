@@ -7,4 +7,4 @@ All code should follow these formatting rules:
 
 Example:
 
-![Standards](images/Screen Shot 2019-06-26 at 5.12.10 PM.png)
+![Standards](images/Code.jpeg)
