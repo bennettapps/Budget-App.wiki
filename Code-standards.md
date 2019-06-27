@@ -7,4 +7,4 @@ All code should follow these formatting rules:
 
 Example:
 
-![Standards](images/Code.jpeg)
+![Standards](https://raw.githubusercontent.com/jesse-bennett/Budget-App/master/images/Code.jpeg)
